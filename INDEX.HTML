@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proteína Whey</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      text-align: center;
+    }
+
+    h1 {
+      color: #333;
+      margin-top: 20px;
+    }
+
+    .contenedor {
+      margin-top: 30px;
+    }
+
+    .imagen {
+      width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .imagen:hover {
+      transform: scale(1.05);
+    }
+
+    .panel {
+      display: none;
+      background-color: #928b8b;
+      width: 60%;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(20, 230, 73, 0.774);
+      animation: aparecer 0.3s ease;
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #3e8e41;
+    }
+  </style>
+</head>
+<body>
+  <h1>Información sobre Proteína Whey</h1>
+
+  <div class="contenedor">
+    <img src="wy.jpeg" alt="Proteína Whey" class="imagen" onclick="mostrarInfo()">
+  </div>
+
+  <div id="panel" class="panel">
+    <h2>Proteína Whey</h2>
+    <p>
+      La proteína Whey es un suplemento elaborado a partir del suero de leche.
+      Es una fuente rica en aminoácidos esenciales que ayuda al crecimiento muscular,
+      mejora la recuperación y favorece la síntesis de proteínas después del entrenamiento.
+    </p>
+    <p><b>Tipos:</b> Concentrado, Aislado e Hidrolizado.</p>
+    <button onclick="cerrarInfo()">Cerrar</button>
+  </div>
+
+  
+  <script>
+    function mostrarInfo() {
+      const panel = document.getElementById("panel");
+      panel.style.display = "block";
+    }
+
+    function cerrarInfo() {
+      const panel = document.getElementById("panel");
+      panel.style.display = "none";
+    }
+  </script>
+</body>
+</html>
